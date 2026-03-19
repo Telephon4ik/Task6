@@ -1,0 +1,13 @@
+C:\Users\Admin\source\repos\Task6\Task6\obj\Debug\Task6.csprojAssemblyReference.cache
+C:\Users\Admin\source\repos\Task6\Task6\obj\Debug\Task6.Properties.Resources.resources
+C:\Users\Admin\source\repos\Task6\Task6\obj\Debug\Task6.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\Task6\Task6\obj\Debug\Task6.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\Task6\Task6\bin\Debug\Task6.exe.config
+C:\Users\Admin\source\repos\Task6\Task6\bin\Debug\Task6.exe
+C:\Users\Admin\source\repos\Task6\Task6\bin\Debug\Task6.pdb
+C:\Users\Admin\source\repos\Task6\Task6\obj\Debug\Task6.Form1.resources
+C:\Users\Admin\source\repos\Task6\Task6\obj\Debug\Task6.exe
+C:\Users\Admin\source\repos\Task6\Task6\obj\Debug\Task6.pdb
+C:\Users\Admin\source\repos\Task6\Task6\obj\Debug\Task6.Main.resources
+C:\Users\Admin\source\repos\Task6\Task6\obj\Debug\Task6.Form2.resources
+C:\Users\Admin\source\repos\Task6\Task6\obj\Debug\Task6.Form3.resources
